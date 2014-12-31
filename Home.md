@@ -1,3 +1,7 @@
+# Links
+**Trello:** https://trello.com/b/VMR05fcH/ethereum-101
+
+
 # Topics
 * Decentralization - Philosophy and Application -- Cameron
 * Trust & Trustlessness -- Cameron 
