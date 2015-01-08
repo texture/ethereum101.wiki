@@ -5,7 +5,7 @@
 # Topics
 
 * [[Decentralization - Philosophy and Application|Decentralization---Philosophy-and-Application]] -- Cameron
-* Trust & Trustlessness -- Cameron 
+* [[Trust-&-Trustlessness]] -- Cameron 
 * [[Cryptocurrencies  - Texture|Cryptocurrencies]]
 * Blockchains -- Cameron
 * Consensus. PoS. - Texture
