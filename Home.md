@@ -6,7 +6,7 @@
 
 * [[Decentralization - Philosophy and Application|Decentralization---Philosophy-and-Application]] -- Cameron
 * [[Trust-&-Trustlessness]] -- Cameron 
-* [[Cryptocurrencies  - Texture|Cryptocurrencies]]
+* [[Cryptocurrencies|Cryptocurrencies]] -- Texture
 * Blockchains -- Cameron
 * Consensus. PoS. - Texture
 * Public-private key cryptography 
