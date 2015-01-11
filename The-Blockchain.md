@@ -39,10 +39,10 @@
 * What are transactions?
 * Within a transaction
 1. Transaction hash
-1. Sender addresses
-1. Receiver addresses
-1. Sub-transaction values
-1. Total transaction value
+2. Sender addresses
+3. Receiver addresses
+4. Sub-transaction values
+5. Total transaction value
 * Blocks of transactions = groups of transactions
 * Properties of a block:
 1. Block ID
