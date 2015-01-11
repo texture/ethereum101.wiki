@@ -1,9 +1,6 @@
 # **The Blockchain 101**
 
 
-***
-
-
 ## Blockchain history
 * Coining (ha!) the term “blockchain”
 * Who invented this? (Or: I’ve heard of a Satoshi…?)
