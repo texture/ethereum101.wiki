@@ -65,7 +65,7 @@
 * And then yay! Verified block added to blockchain!
 * For even more technical fun, check out this series: [Bitcoin Guide (Part 2 - The Blockchain)](https://www.youtube.com/watch?v=1tVaA57sP9k) 
 
-### A super brief overview of some challenges of older blockchains (like the one powering Bitcoin)
+### A super brief overview covering some of the challenges _blocking_ (ha!) the scalability of older blockchains (like the one powering Bitcoin)
 
 ## Enter Ethereum: Our hero!
 ### From Joseph Lubin on the blog:
@@ -76,11 +76,9 @@
 * Consensus as security
 * How Ethereum miners are rewarded
 * What is Ether?
-
 * Fuel
 * Distributed applications will require ether
 * Security
-
 * For more from Joseph Lubin’s post: [What is Ethereum? Project, Platform, Fuel, Stack.](https://blog.ethereum.org/2014/05/14/what-is-ethereum-project-platform-fuel-stack/)
 
 ## Oh, the possibilities…
