@@ -2,7 +2,7 @@
 
 
 ## Blockchain history
-* Coining (ha!) the term “blockchain”
+* _Coining_ (ha!) the term “blockchain”
 * Who invented this? (Or: I’ve heard of a Satoshi…?)
 * The original intention and purpose of the blockchain
 * Bitcoin as blockchain technology’s first and most well-known application
