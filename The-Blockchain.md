@@ -69,7 +69,7 @@
 
 ## Enter Ethereum: Our hero!
 ### From Joseph Lubin on the blog:
-> “The Ethereum Project is an open source, community-driven effort designed to create a next-generation distributed application platform intended to be maximally flexible and powerful in the possibilities that it enables.”
+> “The Ethereum Project is an open source, community-driven effort designed to create a next-generation distributed application platform intended to be maximally flexible and powerful in the possibilities that it enables.” <
 * Ethereum’s own blockchain
 * The Genesis block
 * Consensus as security
