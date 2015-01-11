@@ -7,7 +7,7 @@
 * [[Decentralization - Philosophy and Application|Decentralization---Philosophy-and-Application]] -- Cameron
 * [[Trust-&-Trustlessness]] -- Cameron 
 * [[Cryptocurrencies|Cryptocurrencies]] -- Texture
-* [[The blockchain|The-blockchain]] -- Sarah
+* [[The Blockchain|The-Blockchain]] -- Sarah
 * Consensus. PoS. - Texture
 * Public-private key cryptography 
 * Smart Contracts -- Sarah
