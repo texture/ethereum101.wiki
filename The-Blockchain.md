@@ -65,7 +65,7 @@
 * And then yay! Verified block added to blockchain!
 * For even more technical fun, check out this series: [Bitcoin Guide (Part 2 - The Blockchain)](https://www.youtube.com/watch?v=1tVaA57sP9k) 
 
-### A super brief overview covering some of the challenges _blocking_ (ha!) the scalability of older blockchains (like the one powering Bitcoin)
+### A super brief overview covering some of the challenges that are _blocking_ (ha!) the scalability of older blockchains (like the one powering Bitcoin)
 
 ## Enter Ethereum: Our hero!
 ### From Joseph Lubin on the blog:
