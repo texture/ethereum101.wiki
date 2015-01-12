@@ -1,1 +1,13 @@
-Testing...
+* History of cryptocurrency / bitcoin. 
+* What is a currency?
+* What is cryptography?
+* How does a cryptocurrency differ from traditional currency?
+* Where does the currency come from? How is it created?
+* How does a wallet work?
+* Blockchain - public ledger
+* Bitcoin 
+* Altcoins - Litecoin, Peercoin, Namecoin
+* Security & Consensus
+* Proof of Work
+* Proof of Stake
+* Mining Pools
