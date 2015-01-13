@@ -1,1 +1,1 @@
-Text fill me out. 
+* Democracy as decentralization philosophy
