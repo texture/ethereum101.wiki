@@ -11,7 +11,7 @@
 * Too many people
 * Anonymity
 * Had to somehow agree on issues and affairs
-*** Centralized Entities**
+**Centralized Entities**
 * Consensus to; represent, organize, educate, judicate 
 * The rise of centralized entities: Banks, Governments, Corporations, Schools, Courts
 * Helped to scale humanity and shaped civilization
