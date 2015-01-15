@@ -6,7 +6,8 @@
 * 1776
 * Where we're at now
 
-**Trust & Reputation**
+**People Based Trust**
+*Trust & Reputation*
 * Memory (150 people)
 * Too many people
 * Anonymity
@@ -21,3 +22,5 @@
 * Revolutions in vain (replace one centralized system with another.)
 * They Formed our everyday reality that was rarely questioned (Fish in Water)
 * No alternatives that would scale
+
+**Until Now**
