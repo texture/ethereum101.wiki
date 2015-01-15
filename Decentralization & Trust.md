@@ -1,6 +1,8 @@
 * http://en.wikipedia.org/wiki/Decentralization
 
 **Basic Philosophy / Political History**
+* The Fractal Nature of Decentralization
+* Systems theory?
 * Large centralized power invites corruption
 * French Revolution 
 * 1776
