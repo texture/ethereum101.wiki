@@ -12,6 +12,8 @@
 * Where we're at now
 
 **Trust**
+* The Decentralization of Power is inherently linked to the notion of Trust
+* In this case there are two forms of trust People Based and Technological
 
 **People Based Trust**
 *Trust & Reputation*
@@ -53,11 +55,12 @@
 * Open Source Ecology
 
 **Blockchain Technology as a Devolution**
-A Socioeconomic Devolution (Never existed since decentralized tribes)
+* A Socioeconomic Devolution (Never existed since decentralized tribes)
 In a decentralized tribe, everyone trusts each other because reputation is on the line; no rulers or representatives needed) Trust the Math!
-Only trust is in Open Source Math and Encryption that is auditable by anyone who wants to
-Flips the Pyramid upside down (Subverts Hierarchy Systems distributes power to the public) 
-This means anyone can be their own Bank & No Central Banks manipulating money supply)
-2 Billion people are unbanked in the world, a smartphone and internet can connect them to the global Tradenet that is forming. 
-Transcends National Barriers, DAO’s
-Because it’s decentralized there is no “head to cut off” secure blockchains can not be stopped by central governments.
+* Only trust is in Open Source Math and Encryption that is auditable by anyone who wants to
+* Flips the Pyramid upside down (Subverts Hierarchy Systems distributes power to the public) 
+* This means anyone can be their own Bank & No Central Banks manipulating money supply)
+* 2 Billion people are unbanked in the world, a smartphone and internet can connect them to the global Tradenet that is forming. 
+* Transcends National Barriers, DAO’s
+* Because it’s decentralized there is no “head to cut off” secure blockchains can not be stopped by central governments.
+* Together with the Megatrend of Decentralization and Open systems Blockchain Tech will fuel a Planetary Devolution
