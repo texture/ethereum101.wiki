@@ -26,6 +26,7 @@
 **Until Now**
 
 **Technology Based Trust**
+
 **Bitcoin (Blockchain Technology)**
 * Decentralized Currency (Protocol)
 * Public Ledger (Transparent)
