@@ -24,3 +24,24 @@
 * No alternatives that would scale
 
 **Until Now**
+
+**Technology Based Trust**
+**Bitcoin (Blockchain Technology)**
+* Decentralized Currency (Protocol)
+* Public Ledger (Transparent)
+* Trust is based on Open Source Code
+* Code can be reviewed by anyone
+* Digital Scarcity (can’t counterfeit)
+* Scales Globally
+* No representatives needed (theoretically)
+* No Third Parties all Peer-to-Peer
+
+**Decentralization as a Megatrend**
+* 3D printers
+* Solar Energy
+* The internet 
+* Tiny Houses
+* Electric Cars
+* Open Source Ecology
+
+
