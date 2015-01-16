@@ -3,6 +3,7 @@
 **Basic Philosophy**
 * The Fractal Nature of Decentralization
 * Systems theory?
+* Letting go
 
 **In Reference to Politics & Power**
 * The Decentralization of Power
