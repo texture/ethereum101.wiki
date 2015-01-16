@@ -1,8 +1,9 @@
 * http://en.wikipedia.org/wiki/Decentralization
 
 **Basic Philosophy**
-* The Fractal Nature of Decentralization
-* Systems theory?
+* Universe is Decentralized, there's no center
+* The Fractal Nature of Decentralization; Merger and Division
+* Systems theory why Decentralized systems are more resilient (No Head to Cut off)
 * Letting go
 
 **In Reference to Politics & Power**
@@ -56,7 +57,7 @@
 * Open Source Ecology
 
 **Blockchain Technology as a Devolution**
-* Together with the Megatrend of Decentralization and Open systems Blockchain Tech will fuel a Planetary Devolution
+* Together with the Megatrend of Decentralization and Open systems Blockchain Tech will likely fuel a Planetary Devolution
 *Socioeconomic Devolution (Never existed since decentralized tribes) A
 In a decentralized tribe, everyone trusts each other because reputation is on the line; no rulers or representatives needed) Trust the Math!
 * Only trust is in Open Source Math and Encryption that is auditable by anyone who wants to
