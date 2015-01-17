@@ -4,7 +4,7 @@
 
 # Topics
 
-* [[Decentralization-&-Trust]] -- Cameron 
+* [[Decentralization-&-Trust|Decentralization and Trust]] -- Cameron 
 * [[Cryptocurrencies|Cryptocurrencies]] -- Texture
 * [[The Blockchain|The-Blockchain]] -- Sarah
 * Consensus. PoS. - Texture
