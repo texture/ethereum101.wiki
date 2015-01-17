@@ -8,7 +8,7 @@
 
 **In Reference to Politics & Power**
 * The Decentralization of Power
-* Political Roots
+* Political Roots, Decentralism, Decentralists
 * French Revolution 
 * 1776
 * Where we're at now
