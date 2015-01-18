@@ -1,8 +1,10 @@
 * http://en.wikipedia.org/wiki/Decentralization
 
 **Basic Philosophy**
-* Universe is Decentralized, there's no center
+* The Ambiguous Nature of Decentralization
+Decentralization is completely ambiguous and depends solely on perspective. For example we could say the Universe is Decentralized, and it would seem that way but if we start thinking of multiple universes all of a sudden ours seems centralized. Another example close to home is you could say Bitcoin is a fully decentralized network, and in a sense it is, but if an asteroid blew up the earth and all our satellites than Bitcoin would turn out to be fully centralized. It all depends on perspective and what reference point we're using, it's important to keep this in mind when debating with people on how centralized or decentralized something is. Something can be fully decentralized and fully centralized at the same time. Or should I say Nothing can be fully decentralized or fully centralized at the same time, it all depends on your perspective, this is the ambiguous paradox of everything. In Bitcoin we use the decentralization spectrum to represent 
 * The Fractal Nature of Decentralization; Merger and Division
+
 * Systems theory why Decentralized systems are more resilient (No Head to Cut off)
 * Letting go
 
