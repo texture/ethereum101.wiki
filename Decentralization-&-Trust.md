@@ -2,7 +2,15 @@
 
 **Basic Philosophy**
 * The Ambiguous Nature of Decentralization
-Decentralization is completely ambiguous and depends solely on perspective. For example we could say the Universe is Decentralized, and it would seem that way but if we start thinking of multiple universes all of a sudden ours seems centralized. Another example close to home is you could say Bitcoin is a fully decentralized network, and in a sense it is, but if an asteroid blew up the earth and all our satellites than Bitcoin would turn out to be fully centralized. It all depends on perspective and what reference point we're using, it's important to keep this in mind when debating with people on how centralized or decentralized something is. Something can be fully decentralized and fully centralized at the same time. Or should I say Nothing can be fully decentralized or fully centralized at the same time, it all depends on your perspective, this is the ambiguous paradox of everything. In Bitcoin we use the decentralization spectrum to represent 
+The state of how centralized or how decentralized a system is depends solely on perspective and a reference point. For example, we could say our Universe is decentralized, and it would seem that way, but if we zoom out to a presumable multiverse (many universes), our universe suddenly appears as a centralized node in a greater "decentralized" system. This of course is the telescopic and fractal nature of reality, a seamless flow of merger and division. 
+
+Here's another example more relevant to our discussion. Many people make claim that the Bitcoin network is a fully decentralized network, in a sense it is, but if an asteroid suddenly destroyed the earth and all of our satellites, than in hindsight the Bitcoin network would have appeared centralized.
+
+In a sense all that decentralized means is "less centralized" denoting a direction of division away from a reference point. Something can be fully decentralized and fully centralized at the same time. Or should I say Nothing can be fully decentralized or fully centralized at the same time, it all depends on your perspective, such is the ambiguous paradox of everything. 
+
+In Ethereum and Bitcoin we use the decentralization spectrum in reference to people based trust. The more decentralized (less centralized) these systems are, the less prone to human corruption they are, this is sometimes referred to as "trustless" systems but really all we're doing is trusting technology instead of people. This is what we mean by the "Decentralization of Power".
+
+ 
 * The Fractal Nature of Decentralization; Merger and Division
 
 * Systems theory why Decentralized systems are more resilient (No Head to Cut off)
