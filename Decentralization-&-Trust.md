@@ -3,7 +3,7 @@
 **Basic Philosophy**
 * The Ambiguous Nature of Decentralization
 
-The state of how centralized or how decentralized a system is depends solely on perspective and a reference point. For example, we could say our Universe is decentralized, and it would seem that way, but if we zoom out to a presumable multiverse (many universes), our universe suddenly appears as a centralized node in a greater "decentralized" system. This of course is the telescopic and fractal nature of reality, a seamless flow of merger and division. 
+The state of how centralized or how decentralized a system is depends solely on perspective and a reference point. For example, we could say our Universe is decentralized, and it would seem that way, but if we zoom out to the presumable Multiverse (many universes), our universe suddenly appears as a centralized node in a greater "decentralized" system. This of course is the telescopic and fractal nature of reality, a seamless flow of merger and division. 
 
 Here's another example more relevant to our discussion. Many people make claim that the Bitcoin network is a fully decentralized network, in a sense it is, but if an asteroid suddenly destroyed the earth and all of our satellites, than in hindsight the Bitcoin network would have appeared centralized.
 
