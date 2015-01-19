@@ -9,7 +9,7 @@ Here's another example more relevant to our discussion. Many people make claim t
 
 In a sense all that decentralized means is "less centralized" denoting a direction of division away from a reference point. Something can be fully decentralized and fully centralized at the same time. Or should I say Nothing can be fully decentralized or fully centralized at the same time, it all depends on your perspective and reference point, such is the ambiguous paradox of everything. 
 
-In Ethereum and Bitcoin we use the decentralization spectrum in reference to people based trust. The more decentralized (less centralized) these systems are, the less prone to human corruption they are, this is sometimes referred to as "trustless" systems but really all we're doing is trusting technology instead of people and also trusting that, that asteroid won't wipe us out. This is what we mean by the "Decentralization of Power".
+In Ethereum and Bitcoin we use the decentralization spectrum in reference to people based trust. The more decentralized (less centralized) these systems are, the less prone to human corruption they are, this is sometimes referred to as "trustless" systems but really all we're doing is trusting technology instead of people, this is what we mean by the "Decentralization of Power".
 
  
 * The Fractal Nature of Decentralization; Merger and Division
