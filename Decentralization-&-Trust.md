@@ -3,11 +3,13 @@
 **Basic Philosophy**
 * The Ambiguous Nature of Decentralization
 
+Before we get into detail about trust and decentralization, it's important to understand what we mean by a decentralized system in general.
+
 The state of how centralized or how decentralized a system is depends solely on perspective and a reference point. For example, we could say our Universe is decentralized, and it would seem that way, but if we zoom out to the presumable Multiverse (many universes), our universe suddenly appears as a centralized node in a greater "decentralized" system. This of course is the telescopic and fractal nature of reality, a seamless flow of merger and division. 
 
 Here's another example more relevant to our discussion. Many people make claim that the Bitcoin network is a fully decentralized network, in a sense it is, but if an asteroid suddenly destroyed the earth and all of our satellites, than in hindsight the Bitcoin network would have appeared centralized.
 
-In a sense all that decentralized means is "less centralized" denoting a direction of division away from a reference point. Something can be fully decentralized and fully centralized at the same time. Or should I say Nothing can be fully decentralized or fully centralized at the same time, it all depends on your perspective and reference point, such is the ambiguous paradox of everything. 
+In a sense all that decentralized means is "less centralized" denoting a direction or division away from a reference point. Something can be fully decentralized and fully centralized at the same time. Or should I say Nothing can be fully decentralized or fully centralized at the same time, it all depends on your perspective and reference point, such is the ambiguous paradox of everything. 
 
 In Ethereum and Bitcoin we use the decentralization spectrum in reference to people based trust. The more decentralized (less centralized) these systems are, the less prone to human corruption they are, this is sometimes referred to as "trustless" systems but really all we're doing is trusting technology instead of people, this is what we mean by the "Decentralization of Power".
 
