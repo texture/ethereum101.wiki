@@ -5,14 +5,15 @@
 
 Before we get into detail about trust and decentralization, it's important to understand what we mean by a decentralized system in general.
 
-The state of how centralized or how decentralized a system is depends solely on perspective and a reference point. For example, we could say our Universe is decentralized, and it would seem that way, but if we zoom out to the presumable Multiverse (many universes), our universe suddenly appears as a centralized node in a greater "decentralized" system. This of course is the telescopic and fractal nature of reality, a seamless flow of merger and division. 
+The state of how centralized or how decentralized a system is, depends solely on perspective and a reference point. For example, we could say our Universe is decentralized, and it would seem that way, but if we zoom out to the presumable Multiverse (many universes), our universe suddenly appears as a centralized node in a greater "decentralized" system. This is the telescopic and fractal nature of reality, sometimes referred to as 'fractal cosmology'.
 
-Here's another example more relevant to our discussion. Many people make claim that the Bitcoin network is a fully decentralized network, in a sense it is, but if an asteroid suddenly destroyed the earth and all of our satellites, than in hindsight the Bitcoin network would have appeared centralized.
+It can help to visualize the Cosmos as a seamless flow of merger and division with no separation. This can sometimes be confusing because we naturally like to separate ourselves from nature to better understand the world and defend ourselves from it. Similarly we often separate technology from nature when really nature, humans, and technology are ALL part of nature. There's even a new theory that Bitcoin might actually be a form of electronic life.
+ 
+Here's another example more relevant to our discussion. Many people make claim that the Bitcoin network is a fully decentralized network, in a sense it is, but if an asteroid suddenly destroyed the earth and all of our satellites, then in hindsight the Bitcoin network would have appeared centralized, and for that matter everything else on Earth would as well.
 
-In a sense all that decentralized means is "less centralized" denoting a direction or division away from a reference point. Something can be fully decentralized and fully centralized at the same time. Or should I say Nothing can be fully decentralized or fully centralized at the same time, it all depends on your perspective and reference point, such is the ambiguous paradox of everything. 
+In a sense all that decentralized means is "less centralized" denoting a direction or division away from a reference point. Something can be fully decentralized and fully centralized at the same time. Or should I say nothing can be fully decentralized or fully centralized at the same time, it all depends on your perspective and reference point, such is the ambiguous paradox of everything. 
 
-In Ethereum and Bitcoin we use the decentralization spectrum in reference to servers in a network. The more decentralized (less centralized) these systems are, the less prone to human corruption they are, this is sometimes referred to as "trustless" systems but really all we're doing is trusting technology instead of people, this is what we mean by the "Decentralization of Power".
-
+In Ethereum and Bitcoin we use the decentralization spectrum in reference to servers in a network. The more decentralizedthese systems are, the less prone to human corruption they are. For example Mt GOX was a bitcoin exchange that held bitcoin in centralized servers creating a central point of failure where humans could corrupt their system. Mt. Gox this is sometimes referred to as "trustless" systems but really all we're doing is trusting technology (code) instead of humans (words).
  
 * The Fractal Nature of Decentralization; Merger and Division
 
