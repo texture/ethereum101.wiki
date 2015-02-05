@@ -34,3 +34,5 @@ Cryptocurrency, on the other hand, requires no centralized authority to create i
 * Practical use cases - sending money to poorer countries, internet purchases. 
 * Why use this instead of the banking system / money? - fees, inability to transfer via internet. 
 * Programmable money
+
+### Questions
