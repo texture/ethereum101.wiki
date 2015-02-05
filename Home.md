@@ -14,6 +14,7 @@
 * Advanced Applications - Schellingcoin 
 * Advanced Applications - DAOs/DASs -- Cameron
 * Reputation -- Sarah
+* Glossary - Everyone
 
 # Process
 Wiki -> Slideshows -> Video Presentations -> Booklet
