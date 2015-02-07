@@ -11,7 +11,7 @@ Mailbox example
 
 wax signature
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Public_key_encryption.svg/500px-Public_key_encryption.svg.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Public_key_encryption.svg/300px-Public_key_encryption.svg.png)
 
 ## Public-keys in Bitcoin and Ethereum
 * Keys on blockchain
