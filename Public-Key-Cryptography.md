@@ -17,6 +17,7 @@ wax signature
 ## Blockchain as a key-distribution mechanism
 * Foundation of many uses of the blockchain
 
-## Links for reference
-* [wikipedia](http://en.wikipedia.org/wiki/Public-key_cryptography)
-* [how stuff works](http://computer.howstuffworks.com/encryption4.htm)
+### See also
+* Wikipedia article on [public-key cryptography](http://en.wikipedia.org/wiki/Public-key_cryptography)
+* The How-stuff-works article on [encryptioin](http://computer.howstuffworks.com/encryption4.htm)
+* Infosec article on [cryptography](http://www.infosectoday.com/Articles/Intro_to_Cryptography/Introduction_Encryption_Algorithms.htm)
