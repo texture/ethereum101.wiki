@@ -5,11 +5,11 @@ In the 1970s, British government cryptographers invented public-key cryptography
 
 Today, public-key cryptography is used every time you visit a website that starts with 'https', every time an engineer uses SSH (secure shell), or every time you use Bitcoin.
 
-## _I'm no cryptographer, explain what it is in simple terms._
+## _Can you explain it in simple terms?_
 
+Mailbox example
 
-Why is public-key cryptography so special?
-
+wax signature
 
 ## Public-keys in Bitcoin and Ethereum
 * Keys on blockchain
