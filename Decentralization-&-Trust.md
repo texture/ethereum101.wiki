@@ -2,6 +2,8 @@
 
 **Basic Philosophy**
 * The Ambiguous Nature of Decentralization
+Scale of Reference
+
 
 Before we get into detail about trust and decentralization, it's important to understand what we mean by a decentralized system in general.
 
