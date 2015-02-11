@@ -15,9 +15,9 @@ Above we mentioned public-key crypto as providing a secure message box with two 
 The figure below shows the way the process works in practice.  Anyone can encode a message for Alice using her public key (which she might post on her Twitter account, or her email signature), while only Alice can decrypt the messages using her private key. A similar process can be used to make secure signatures.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Public_key_encryption.svg/300px-Public_key_encryption.svg.png)
 
+## Public-keys in Ethereum
 
-## Public-keys in Bitcoin and Ethereum
-* Keys on blockchain
+Each Ethereum address is associated with its owner's public key. When you send some ether to someone, you create a message (transaction), attaching the new owner's public key to this amount of coins, and sign it with your private key. When this transaction is broadcast to the Ethereum network, this lets everyone know that the new owner of these coins is the owner of the new key. Your signature on the message verifies for everyone that the message is authentic. The complete history of transactions is kept by everyone, so anyone can verify who is the current owner of any particular group of coins. The same procedure is used by Bitcoin.
 
 Finally we note that a blockchain such as used by Bitcoin and Ethereum can be as an efficient and trusted way to distribute public keys.  Ethereum in particular will have a few features (built-in identity) that will facilitate uses such as secure DNS or secure messaging.  
 
