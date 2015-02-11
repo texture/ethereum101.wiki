@@ -7,7 +7,10 @@ Today, public-key cryptography is used every time you visit a website that start
 
 ## _Can you explain it in simple terms?_
 
-Mailbox example
+Above we mentioned public-key crypto as providing a secure message box with two key slots.  Imagine that you have a person to whom you frequently send messages; this person has given you a 'public' key that can be used to lock the box, while she keeps another (related) 'private' key that is used to unlock the box. In fact she gives a copy of the public key to anyone who wants to send her a message.  When you want to send a message to this person you can just put the message in the box, lock by using the 'public' key, and then send it to her. When she receives it, she simply uses her private key to unlock the box.
+
+[Wikipedia](http://en.wikipedia.org/wiki/Public-key_cryptography) gives a similar explanation: 
+> An analogy to public-key encryption is that of a locked mail box with a mail slot. The mail slot is exposed and accessible to the public – its location (the street address) is, in essence, the public key. Anyone knowing the street address can go to the door and drop a written message through the slot. However, only the person who possesses the key can open the mailbox and read the message.
 
 wax signature
 
