@@ -12,9 +12,9 @@ Above we mentioned public-key crypto as providing a secure message box with two 
 [Wikipedia](http://en.wikipedia.org/wiki/Public-key_cryptography) gives a similar explanation: 
 > An analogy to public-key encryption is that of a locked mail box with a mail slot. The mail slot is exposed and accessible to the public – its location (the street address) is, in essence, the public key. Anyone knowing the street address can go to the door and drop a written message through the slot. However, only the person who possesses the key can open the mailbox and read the message.
 
-wax signature
-
+The figure below shows the way the process works in practice.  Anyone can encode a message for Alice using her public key (which she might post on her Twitter account, or her email signature), while only Alice can decrypt the messages using her private key. A similar process can be used to make secure signatures.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Public_key_encryption.svg/300px-Public_key_encryption.svg.png)
+
 
 ## Public-keys in Bitcoin and Ethereum
 * Keys on blockchain
