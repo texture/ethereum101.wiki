@@ -19,8 +19,7 @@ The figure below shows the way the process works in practice.  Anyone can encode
 ## Public-keys in Bitcoin and Ethereum
 * Keys on blockchain
 
-## Blockchain as a key-distribution mechanism
-* Foundation of many uses of the blockchain
+Finally we note that a blockchain such as used by Bitcoin and Ethereum can be as an efficient and trusted way to distribute public keys.  Ethereum in particular will have a few features (built-in identity) that will facilitate uses such as secure DNS or secure messaging.  
 
 ### See also
 * Wikipedia article on [public-key cryptography](http://en.wikipedia.org/wiki/Public-key_cryptography)
