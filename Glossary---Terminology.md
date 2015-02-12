@@ -9,6 +9,7 @@ EthBlock - Ethereum Blockchain
 
 to put something on the Blockchain - "uploaded" ?
 
+**Smart Contract**
 Is "Smart Contract" the easiest term to use to express what it is?
 Is there something more natural and more easily understood by your Mum and Dad?
 Promise/Agreement/Arrangement/Deal
