@@ -22,3 +22,4 @@
 Pre Internet -> Post Internet -> Post Ethereum
 
 **Use Cases**
+* email / texting / communication
