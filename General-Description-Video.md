@@ -7,16 +7,18 @@
 * Governance
 * DAO
 
-** Blockchain**
+**Blockchain**
 * disintermediation
 * lowers the need for a trusted third party
 * abstraction
 * replacement of brokers / middle men
 * replacing human trust with code
 
-** Concepts **
+**Concepts**
 * Clouds
 * DAOs
 
-** Structure **
+**Structure**
 Pre Internet -> Post Internet -> Post Ethereum
+
+**Use Cases**
