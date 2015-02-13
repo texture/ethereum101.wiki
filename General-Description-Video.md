@@ -6,4 +6,10 @@
 * Escrow
 * Governance
 * DAO
+** Blockchain
+* disintermediation
+* lowers the need for a trusted third party
+* abstraction
+* replacement of brokers / middle men
+* replacing human trust with code
 
