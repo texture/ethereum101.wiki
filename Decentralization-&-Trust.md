@@ -1,6 +1,6 @@
-Intro to Decentralization
+**Intro to Decentralization**
 
-Systems Theory
+**Systems Theory**
 
 *If a system’s function is dependent on a central entity, it’s generally considered centralized. e.g. The Solar System is dependent on our Sun.
 
