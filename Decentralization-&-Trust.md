@@ -2,17 +2,17 @@
 
 **Systems Theory**
 
-*If a system’s function is dependent on a central entity, it’s generally considered centralized. e.g. The Solar System is dependent on our Sun.
+* *If a system’s function is dependent on a central entity, it’s generally considered centralized. e.g. The Solar System is dependent on our Sun.
 
-If a system functions without the need for a central entity, it’s generally considered decentralized. e.g. The Universe.
+* If a system functions without the need for a central entity, it’s generally considered decentralized. e.g. The Universe.
 
-Decentralized systems are more secure and more resilient than centralized systems because there’s no “head to cut off”.
+* Decentralized systems are more secure and more resilient than centralized systems because there’s no “head to cut off”.
 
-Centralized systems can be more efficient but they’re also more susceptible to corruption and existential threats.
+* Centralized systems can be more efficient but they’re also more susceptible to corruption and existential threats.
 
-The Ambiguous Nature of Everything
+* The Ambiguous Nature of Everything
 
-Decentralization is a natural phenomenon and emerges from the constant flow of merger and division. 
+* Decentralization is a natural phenomenon and emerges from the constant flow of merger and division. 
 
 * It’s important to note that all systems can be both centralized and decentralized at the same time, depending on which reference point we use.
 
