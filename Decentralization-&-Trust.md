@@ -1,4 +1,4 @@
-**Intro to Decentralization**
+### # **Intro to Decentralization**
 
 **Systems Theory**
 
@@ -14,11 +14,11 @@ The Ambiguous Nature of Everything
 
 Decentralization is a natural phenomenon and emerges from the constant flow of merger and division. 
 
-It’s important to note that all systems can be both centralized and decentralized at the same time, depending on which reference point we use.
+* It’s important to note that all systems can be both centralized and decentralized at the same time, depending on which reference point we use.
 
-For example, if our reference point is computing networks, Ethereum is decentralized, because it uses a peer-to-peer network rather than centralized servers.
+* For example, if our reference point is computing networks, Ethereum is decentralized, because it uses a peer-to-peer network rather than centralized servers.
 
-But if our reference point is the existential threat of a large asteroid destroying Earth, Ethereum is centralized.
+* But if our reference point is the existential threat of a large asteroid destroying Earth, Ethereum is centralized.
 
 The Decentralization of Power
 
