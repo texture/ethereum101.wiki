@@ -1,85 +1,92 @@
-* http://en.wikipedia.org/wiki/Decentralization
+Cameron Gray
 
-**Basic Philosophy**
-* The Ambiguous Nature of Decentralization
-Scale of Reference
+Intro to Decentralization
 
+Systems Theory
 
-Before we get into detail about trust and decentralization, it's important to understand what we mean by a decentralized system in general.
+If a system’s function is dependent on a central entity, it’s generally considered centralized. e.g. The Solar System is dependent on our Sun.
 
-The state of how centralized or how decentralized a system is, depends solely on perspective and a reference point. For example, we could say our Universe is decentralized, and it would seem that way, but if we zoom out to the presumable Multiverse (many universes), our universe suddenly appears as a centralized node in a greater "decentralized" system. This is the telescopic and fractal nature of reality, sometimes referred to as 'fractal cosmology'.
+If a system functions without the need for a central entity, it’s generally considered decentralized. e.g. The Universe.
 
-It can help to visualize the Cosmos as a seamless flow of merger and division with no separation. This can sometimes be confusing because we naturally like to separate ourselves from nature to better understand the world and defend ourselves from it. Similarly we often separate technology from nature when really nature, humans, and technology are ALL part of nature. There's even a new theory that Bitcoin might actually be a form of electronic life.
- 
-Here's another example more relevant to our discussion. Many people make claim that the Bitcoin network is a fully decentralized network, in a sense it is, but if an asteroid suddenly destroyed the earth and all of our satellites, then in hindsight the Bitcoin network would have appeared centralized, and for that matter everything else on Earth would as well.
+Decentralized systems are more secure and more resilient than centralized systems because there’s no “head to cut off”.
 
-In a sense all that decentralized means is "less centralized" denoting a direction or division away from a reference point. Something can be fully decentralized and fully centralized at the same time. Or should I say nothing can be fully decentralized or fully centralized at the same time, it all depends on your perspective and reference point, such is the ambiguous paradox of everything. 
+Centralized systems can be more efficient but they’re also more susceptible to corruption and existential threats.
 
-In Ethereum and Bitcoin we use the decentralization spectrum in reference to servers in a network. The more decentralizedthese systems are, the less prone to human corruption they are. For example Mt GOX was a bitcoin exchange that held bitcoin in centralized servers creating a central point of failure where humans could corrupt their system. Mt. Gox this is sometimes referred to as "trustless" systems but really all we're doing is trusting technology (code) instead of humans (words).
- 
-* The Fractal Nature of Decentralization; Merger and Division
+The Ambiguous Nature of Everything
 
-* Systems theory why Decentralized systems are more resilient (No Head to Cut off)
-* Letting go
+Decentralization is a natural phenomenon and emerges from the constant flow of merger and division. 
 
-**In Reference to Politics & Power**
-* The Decentralization of Power
-* Political Roots; Decentralism, Decentralists
-* French Revolution 
-* 1776
-* Where we're at now
+It’s important to note that all systems can be both centralized and decentralized at the same time, depending on which reference point we use.
 
-**Trust**
-* The Decentralization of Power is inherently linked to the notion of Trust
-* In this case there are two forms of trust People Based and Technological
+For example, if our reference point is computing networks, Ethereum is decentralized, because it uses a peer-to-peer network rather than centralized servers.
 
-**People Based Trust**
-*Trust & Reputation*
-* Memory (150 people)
-* Too many people
-* Anonymity
-* Had to somehow agree on issues and affairs
+But if our reference point is the existential threat of a large asteroid destroying Earth, Ethereum is centralized.
 
-**Centralized Entities**
-* Consensus to; represent, organize, educate, judicate 
-* The rise of centralized entities: Banks, Governments, Corporations, Schools, Courts
-* Helped to scale humanity and shaped civilization
-* Concentration of power led to Kleptocratic Corruption, War, and Poverty
-* Regardless of political ideology
-* Revolutions in vain (replace one centralized system with another.)
-* They Formed our everyday reality that was rarely questioned (Fish in Water)
-* No alternatives that would scale
+The Decentralization of Power
 
-**Until Now**
+For the purpose of simplicity we’ll ignore Earth’s existential threats and focus on decentralization as a trend in our socioeconomic structures 
 
-**Technology Based Trust**
+The decentralization of power can be summed up very easily, it’s about taking away power from corrupt centralized institutions, and redistributing it to the people who entrusted that power in the first place. 
 
-**Bitcoin (Blockchain Technology)**
-* Decentralized Currency (Protocol)
-* Public Ledger (Transparent)
-* Trust is based on Open Source Code
-* Code can be reviewed by anyone
-* Digital Scarcity (can’t counterfeit)
-* Scales Globally
-* No representatives needed (theoretically)
-* No Third Parties all Peer-to-Peer
+The decentralization of power is inherently linked to the notion of Trust, there are two forms and it can not be stressed enough that this is the crucial thing to understandtwo forms of trust People-Based Trust and the unprecedented emergence of Technology-Based Trust
 
-**Decentralization as a Megatrend**
-* 3D printers
-* Solar Energy
-* The internet 
-* Tiny Houses
-* Electric Cars
-* Open Source Ecology
+People-Based Trust
 
-**Blockchain Technology as a Devolution**
-* Together with the Megatrend of Decentralization and Open systems Blockchain Tech will likely fuel a Planetary Devolution
-*Socioeconomic Devolution (Never existed since decentralized tribes) A
-In a decentralized tribe, everyone trusts each other because reputation is on the line; no rulers or representatives needed) Trust the Math!
-* Only trust is in Open Source Math and Encryption that is auditable by anyone who wants to
-* Flips the Pyramid upside down (Subverts Hierarchy Systems distributes power to the public) 
-* This means anyone can be their own Bank & No Central Banks manipulating money supply)
-* 2 Billion people are unbanked in the world, a smartphone and internet can connect them to the global Tradenet that is forming. 
-* Transcends National Barriers, DAO’s
-* Allows ground for Polycentric law, individuals being sovereign + lowlevel Ai becoming legal entities
-* Because it’s decentralized there is no “head to cut off” secure blockchains can not be stopped by central governments.
+Millions of years ago we lived in decentralized tribes that functioned without the need for a central authority. Everyone knew and trusted each other and therefore lived in a naturally decentralized social structure.
+
+But our brains have a cognitive memory limit which limits the amount of people we can know and therefore trust, so as civilization grew anonymity did too.
+
+In order to scale humanity the public entrusted power to Representatives & Centralized Authorities with the prospect of reaching consensus for various issues and affairs. 
+
+Acting with good intentions the public allowed highly closed and centralized entities to form like, Governments, Courts, Banks, Schools and Corporations.
+
+Though these entities helped scale Humanity, and arguably made many better off, there remained one large problem, there was no way for the Public to know if the Representatives or Central Authorities are lying or not, and there still isn’t.
+
+This lack of transparency in a Closed and Centralized environment invariably breeds kleptocratic behaviour, corruption, cultural genocide, poverty and war; regardless of political ideology. History has proved time and again that countless Revolutions have ended in vain, always “revolving” one Centralized system for another.
+
+UNTIL NOW!
+
+Technology-Based Trust
+
+The invention of the blockchain allows for people to agree on issues and affairs without the need for a central authority. The network is open source, cryptographically secure, peer-to-peer and autonomous. No representatives or middlemen needed.
+
+Would you rather trust the words of a person you don’t know, or a line of open source code that can be audited by the public? That’s the difference between people-based trust and technology-based trust and is crucial to understanding the significance of the blockchain. Peope store information in their brains and can therefore choose to disclose it or not. Our brains are closed source.
+
+Though it is true we’re simply transferring trust from words to code there is more trust because even though you would need to be an economist or technologist to audit it, we know any technologist can read it. That’s still a huge improvement from trusting a person smiling behind a podium.
+Digital Scarcity, Scales Globally
+
+Transport
+Boats 
+Cars
+Planes 
+Spaceships
+Communication & Information
+The Printing Press
+Libraries
+Telegraph, 
+Telephone, 
+Radio
+Democracy Movements
+French Revolution 
+American Revolution 
+the current Decentralization trend
+
+Decentralization as a Megatrend
+3D printers privacy is enemy
+Solar Energy
+The internet
+Tiny Houses
+Electric Cars
+Open Source Ecology
+Decentralized Technology
+
+Blockchain Technology as a Devolution
+Together with the Megatrend of Decentralization and Open systems Blockchain Tech will likely fuel a Planetary Devolution *Socioeconomic Devolution (Never existed since decentralized tribes)Trust the Math!
+Only trust is in Open Source Math and Encryption that is auditable by anyone who wants to
+Flips the Pyramid upside down (Subverts Hierarchy Systems distributes power to the public)
+This means anyone can be their own Bank & No Central Banks manipulating money supply)
+2 Billion people are unbanked in the world, a smartphone and internet can connect them to the global Tradenet that is forming.
+Transcends National Barriers, DAO’s
+Allows ground for Polycentric law, individuals being sovereign + lowlevel Ai becoming legal entities
+Because it’s decentralized there is no “head to cut off” secure blockchains can not be stopped by central governments.
+
