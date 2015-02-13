@@ -1,10 +1,8 @@
-Cameron Gray
-
 Intro to Decentralization
 
 Systems Theory
 
-If a system’s function is dependent on a central entity, it’s generally considered centralized. e.g. The Solar System is dependent on our Sun.
+*If a system’s function is dependent on a central entity, it’s generally considered centralized. e.g. The Solar System is dependent on our Sun.
 
 If a system functions without the need for a central entity, it’s generally considered decentralized. e.g. The Universe.
 
