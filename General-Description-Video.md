@@ -5,4 +5,5 @@
 * Token for an ecosystem
 * Escrow
 * Governance
+* DAO
 
