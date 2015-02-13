@@ -23,3 +23,5 @@ Pre Internet -> Post Internet -> Post Ethereum
 
 **Use Cases**
 * email / texting / communication
+* selling extra bandwidth, cpu power, storage space
+* 
