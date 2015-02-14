@@ -20,7 +20,7 @@
 
 * But if our reference point is the existential threat of a large asteroid destroying Earth, Ethereum is centralized.
 
-**The Decentralization of Power**
+** The Decentralization of Power **
 
 For the purpose of simplicity we’ll ignore Earth’s existential threats and focus on decentralization as a trend in our socioeconomic structures 
 
