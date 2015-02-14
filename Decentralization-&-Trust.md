@@ -58,12 +58,14 @@
 * Cars
 * Planes 
 * Spaceships
+
 **Communication & Information**
 * The Printing Press
 * Libraries
 * Telegraph, 
 * Telephone, 
 * Radio
+
 **Democracy Movements**
 * French Revolution 
 * American Revolution 
