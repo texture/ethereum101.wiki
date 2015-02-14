@@ -1,4 +1,4 @@
-### # **Intro to Decentralization**
+#**Intro to Decentralization**
 
 **Systems Theory**
 
