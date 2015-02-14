@@ -22,63 +22,62 @@
 
 **The Decentralization of Power**
 
-For the purpose of simplicity we’ll ignore Earth’s existential threats and focus on decentralization as a trend in our socioeconomic structures 
+* For the purpose of simplicity we’ll ignore Earth’s existential threats and focus on decentralization as a trend in our socioeconomic structures 
 
-The decentralization of power can be summed up very easily, it’s about taking away power from corrupt centralized institutions, and redistributing it to the people who entrusted that power in the first place. 
+* The decentralization of power can be summed up very easily, it’s about taking away power from corrupt centralized institutions, and redistributing it to the people who entrusted that power in the first place. 
 
-The decentralization of power is inherently linked to the notion of Trust, there are two forms and it can not be stressed enough that this is the crucial thing to understandtwo forms of trust People-Based Trust and the unprecedented emergence of Technology-Based Trust
+* The decentralization of power is inherently linked to the notion of Trust, there are two forms and it can not be stressed enough that this is the crucial thing to understand two forms of trust People-Based Trust and the unprecedented emergence of Technology-Based Trust
 
-People-Based Trust
+**People-Based Trust**
 
-Millions of years ago we lived in decentralized tribes that functioned without the need for a central authority. Everyone knew and trusted each other and therefore lived in a naturally decentralized social structure.
+* Millions of years ago we lived in decentralized tribes that functioned without the need for a central authority. Everyone knew and trusted each other and therefore lived in a naturally decentralized social structure.
 
-But our brains have a cognitive memory limit which limits the amount of people we can know and therefore trust, so as civilization grew anonymity did too.
+* But our brains have a cognitive memory limit which limits the amount of people we can know and therefore trust, so as civilization grew anonymity did too.
 
-In order to scale humanity the public entrusted power to Representatives & Centralized Authorities with the prospect of reaching consensus for various issues and affairs. 
+* In order to scale humanity the public entrusted power to Representatives & Centralized Authorities with the prospect of reaching consensus for various issues and affairs. 
 
-Acting with good intentions the public allowed highly closed and centralized entities to form like, Governments, Courts, Banks, Schools and Corporations.
+* Acting with good intentions the public allowed highly closed and centralized entities to form like, Governments, Courts, Banks, Schools and Corporations.
 
-Though these entities helped scale Humanity, and arguably made many better off, there remained one large problem, there was no way for the Public to know if the Representatives or Central Authorities are lying or not, and there still isn’t.
+* Though these entities helped scale Humanity, and arguably made many better off, there remained one large problem, there was no way for the Public to know if the Representatives or Central Authorities are lying or not, and there still isn’t.
 
-This lack of transparency in a Closed and Centralized environment invariably breeds kleptocratic behaviour, corruption, cultural genocide, poverty and war; regardless of political ideology. History has proved time and again that countless Revolutions have ended in vain, always “revolving” one Centralized system for another.
+* This lack of transparency in a Closed and Centralized environment invariably breeds kleptocratic behaviour, corruption, cultural genocide, poverty and war; regardless of political ideology. History has proved time and again that countless Revolutions have ended in vain, always “revolving” one Centralized system for another.
 
-UNTIL NOW!
+#UNTIL NOW!
 
-Technology-Based Trust
+**Technology-Based Trust**
 
-The invention of the blockchain allows for people to agree on issues and affairs without the need for a central authority. The network is open source, cryptographically secure, peer-to-peer and autonomous. No representatives or middlemen needed.
+* The invention of the blockchain allows for people to agree on issues and affairs without the need for a central authority. The network is open source, cryptographically secure, peer-to-peer and autonomous. No representatives or middlemen needed.
 
-Would you rather trust the words of a person you don’t know, or a line of open source code that can be audited by the public? That’s the difference between people-based trust and technology-based trust and is crucial to understanding the significance of the blockchain. Peope store information in their brains and can therefore choose to disclose it or not. Our brains are closed source.
+* Would you rather trust the words of a person you don’t know, or a line of open source code that can be audited by the public? That’s the difference between people-based trust and technology-based trust and is crucial to understanding the significance of the blockchain. Peope store information in their brains and can therefore choose to disclose it or not. Our brains are closed source.
 
-Though it is true we’re simply transferring trust from words to code there is more trust because even though you would need to be an economist or technologist to audit it, we know any technologist can read it. That’s still a huge improvement from trusting a person smiling behind a podium.
-Digital Scarcity, Scales Globally
+* Though it is true we’re simply transferring trust from words to code there is more trust because even though you would need to be an economist or technologist to audit it, we know any technologist can read it. That’s still a huge improvement from trusting a person smiling behind a podium.
+* Digital Scarcity, Scales Globally
 
-Transport
-Boats 
-Cars
-Planes 
-Spaceships
-Communication & Information
-The Printing Press
-Libraries
-Telegraph, 
-Telephone, 
-Radio
-Democracy Movements
-French Revolution 
-American Revolution 
-the current Decentralization trend
+**Transport**
+* Boats 
+* Cars
+* Planes 
+* Spaceships
+**Communication & Information**
+* The Printing Press
+* Libraries
+* Telegraph, 
+* Telephone, 
+* Radio
+**Democracy Movements**
+* French Revolution 
+* American Revolution 
 
-Decentralization as a Megatrend
-3D printers privacy is enemy
-Solar Energy
-The internet
-Tiny Houses
-Electric Cars
-Open Source Ecology
-Decentralized Technology
+**Decentralization as a Megatrend**
+* 3D printers privacy is enemy
+* Solar Energy
+* The internet
+* Tiny Houses
+* Electric Cars
+* Open Source Ecology
+* Decentralized Technology
 
-Blockchain Technology as a Devolution
+**Blockchain Technology as a Devolution**
 Together with the Megatrend of Decentralization and Open systems Blockchain Tech will likely fuel a Planetary Devolution *Socioeconomic Devolution (Never existed since decentralized tribes)Trust the Math!
 Only trust is in Open Source Math and Encryption that is auditable by anyone who wants to
 Flips the Pyramid upside down (Subverts Hierarchy Systems distributes power to the public)
