@@ -10,7 +10,7 @@
 
 * Centralized systems can be more efficient but they’re also more susceptible to corruption and existential threats.
 
-* The Ambiguous Nature of Everything
+** The Ambiguous Nature of Everything **
 
 * Decentralization is a natural phenomenon and emerges from the constant flow of merger and division. 
 
@@ -20,7 +20,7 @@
 
 * But if our reference point is the existential threat of a large asteroid destroying Earth, Ethereum is centralized.
 
-The Decentralization of Power
+**The Decentralization of Power**
 
 For the purpose of simplicity we’ll ignore Earth’s existential threats and focus on decentralization as a trend in our socioeconomic structures 
 
