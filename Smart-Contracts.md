@@ -1,12 +1,10 @@
-## Smart Contracts page
-
---- Ok so here's what I've got so far... I still have more to do ---
+## Smart Contracts
 
 **What is a contract?**
 
 It's a set of promises or terms agreed upon by people or groups of people.
 
-Each of these promises might include; a time limit, a value of something, a transaction, a variation between values, an action/product/service to be delivered etc... 
+Each of these promises might include; a value of something, a transaction, a variation between values, an action/product/service to be delivered and a time limit.
 
 These mutually acceptable agreements allow people to cooperate and make deals, while protection for all parties is provided by the law, which acts as a trusted intermediary for securing the agreement.
 
