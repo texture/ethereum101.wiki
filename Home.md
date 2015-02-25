@@ -15,6 +15,7 @@
 * Advanced Applications - DAOs/DASs -- Cameron
 * Reputation -- Sarah
 * Glossary - Everyone
+* Identity
 
 #Video
 * [[General Description Video|General-Description-Video]]
