@@ -9,7 +9,7 @@
 * [[The Blockchain|The-Blockchain]] -- Sarah
 * Consensus. PoS. - Texture
 * [[Public-private key cryptography|Public-Key-Cryptography]] - Chris
-* Smart Contracts -- Robbie
+* [[Smart Contracts|Smart-Contracts]] -- Robbie
 * DApps -- Sarah 
 * Advanced Applications - Schellingcoin 
 * Advanced Applications - DAOs/DASs -- Cameron
