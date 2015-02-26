@@ -1,3 +1,10 @@
+101 condensed
+why decentralized works better than centralized
+DAO's "The Decentralization of Governance"
+DAPPS
+
+
+
 #**Intro to Decentralization**
 
 **Systems Theory**
