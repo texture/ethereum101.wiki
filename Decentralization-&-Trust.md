@@ -6,7 +6,13 @@
 
 *Decentralized computing networks are strictly peer-to-peer and rely on no central entity to perform their fucntion
 
-*If one or even many parts of the decentralized network are destroyed the system can still perform its function. Decentralized systems are more resilient and secure because there is no single point of failure or "no head to cut off" Ethereum's entire structure is based on a decentralized p2p computing architecture.
+*If one or even many parts of the decentralized network are destroyed the system can still perform its function. Decentralized systems are more resilient and secure because there is no single point of failure or "no head to cut off" 
+
+*Ethereum's entire structure is based on a decentralized p2p computing architecture.
+
+*Ethereum can create things called Decentralized Applications or Dapps. Dapps are applications that can't be destroyed or censored because there's no central point of failure. 
+
+*Ethereum can also create what's called Decentralized Autonomous Organizations or DAO's. A DAO is an Organization that can exist anywhere over distance in range of internet. The main difference between a DAO and a normal organization is that it's system of Governance can be maintained by algorithms instead of humans. This is only possible because of blockchain technology.
 
 why decentralized works better than centralized
 DAO's "The Decentralization of Governance"
