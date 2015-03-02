@@ -12,13 +12,11 @@
 
 *Ethereum can create things called Decentralized Applications or Dapps. Dapps are applications that can't be destroyed or censored because there's no central point of failure. 
 
-*Ethereum can also create what's called Decentralized Autonomous Organizations or DAO's. A DAO is an Organization that can exist anywhere over distance in range of internet. The main difference between a DAO and a normal organization is that it's system of Governance can be maintained by algorithms instead of humans. This is only possible because of blockchain technology.
+*Ethereum can also create what's called Decentralized Autonomous Organizations or DAO's. A DAO is an Organization that can exist anywhere over distance in range of internet. The main difference between a DAO and a normal organization is that its governance system is maintained by algorithms instead of humans. This is possible because of blockchain technology.
 
-why decentralized works better than centralized
-DAO's "The Decentralization of Governance"
-DAPPS
+*Like Dapps, In theory DAO's can not be shut down
 
-
+*Smart Contracts, Decentralized Law, Open Source Law VS Human Law, Trust, Ai-to-Ai transactions
 
 #**Intro to Decentralization**
 
