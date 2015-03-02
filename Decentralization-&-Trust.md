@@ -1,4 +1,13 @@
 101 condensed
+
+*centralized computing networks rely on a command and control structure of a central entity to perform their function
+
+*This central entity can be corrupted, incompetent, or be destroyed which in turn destroys the whole function of the system (diagram of central entity with x and whole system being x)
+
+*Decentralized computing networks are strictly peer-to-peer and rely on no central entity to perform their fucntion
+
+*If one or even many parts of the decentralized network are destroyed the system can still perform its function. Decentralized systems are more resilient and secure because there is no single point of failure or "no head to cut off" Ethereum's entire structure is based on a decentralized p2p computing architecture.
+
 why decentralized works better than centralized
 DAO's "The Decentralization of Governance"
 DAPPS
