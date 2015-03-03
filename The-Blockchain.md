@@ -1,4 +1,4 @@
-### Below are some super simple sentences that we can work with to create content for the **Blockchain** presentation once we have corresponding graphics. This is meant to be a **rough** starting point.
+Below are some super simple sentences that we can work with to create content for the **Blockchain** presentation once we have corresponding graphics. This is meant to be a **rough** starting point.
 
 
 ***
