@@ -1,18 +1,20 @@
 101 condensed
 
-*centralized computing networks rely on a command and control structure of a central entity to perform their function
+*Ethereum's structure is based on a decentralized p2p computing architecture.
 
-*This central entity can be corrupted, incompetent, or be destroyed which in turn destroys the whole function of the system (diagram of central entity with x and whole system being x)
+*Centralized computing networks rely on a command and control structure of a central entity to perform their function
 
-*Decentralized computing networks are strictly peer-to-peer and rely on no central entity to perform their fucntion
+*This central entity can be corrupted, or be destroyed which in turn destroys the whole function of the system (diagram of central entity with x and whole system being x)
+
+*Decentralized computing networks are strictly peer-to-peer and rely on no central entity to perform their function
 
 *If one or even many parts of the decentralized network are destroyed the system can still perform its function. Decentralized systems are more resilient and secure because there is no single point of failure or "no head to cut off" 
 
-*Ethereum's entire structure is based on a decentralized p2p computing architecture.
-
 *Ethereum can create things called Decentralized Applications or Dapps. Dapps are applications that can't be destroyed or censored because there's no central point of failure. 
 
-*Ethereum can also create what's called Decentralized Autonomous Organizations or DAO's. A DAO is an Organization that can exist anywhere over distance in range of internet. The main difference between a DAO and a normal organization is that its governance system is maintained by algorithms instead of humans. This is possible because of blockchain technology.
+*Ethereum can also create what's called Decentralized Autonomous Organizations or DAO's. A DAO is an Organization that can exist anywhere over distance in range of internet. The main difference between a DAO and a normal organization is that its governance system is maintained by algorithms instead of humans. 
+
+*All of this is possible because of blockchain technology, the technology allows a way to trust code rather than humans who may be lying.
 
 *Like Dapps, In theory DAO's can not be shut down
 
