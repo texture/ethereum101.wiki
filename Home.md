@@ -10,6 +10,8 @@
 * Consensus. PoS. - Texture
 * [[Public-private key cryptography|Public-Key-Cryptography]] - Chris
 * [[Smart Contracts|Smart-Contracts]] -- Robbie
+* Swarm
+* Whisper
 * DApps -- Sarah 
 * Advanced Applications - Schellingcoin 
 * Advanced Applications - DAOs/DASs -- Cameron
