@@ -18,6 +18,7 @@
 6. all other users’ devices receive the updated information simultaneously — Slide D
 7. consensus is reached — Slide D
 
+
 * After a block of activity has been added to the blockchain, its transactions cannot be altered or removed.
 
 * The blockchain’s record extends from its last verified transaction to its very first block, often referred to as its genesis block.
