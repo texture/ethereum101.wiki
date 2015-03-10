@@ -10,6 +10,7 @@ explain consensus with images that illustrate the Byzantine General’s problem 
 * While many people associate blockchain technology solely with cryptocurrencies or digital money, Ethereum makes it possible to exchange other types of digital information. (list)
 
 * How does the blockchain work? — (illustrations!)
+
 1. activity takes place among users in the network — Slide A
 2. their activity is recorded on an unverified list — Slide A
 3. the unverified list is locked by a math problem — Slide B
