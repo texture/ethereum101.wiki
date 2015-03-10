@@ -1,7 +1,6 @@
 * The blockchain operates within a decentralized network of users.
 
-* The blockchain serves as a foundation for decentralized consensus.
-explain consensus with images that illustrate the Byzantine General’s problem graphically
+* The blockchain serves as a foundation for decentralized consensus. (explain consensus with images that illustrate the Byzantine General’s problem graphically)
 
 * Anyone can access the blockchain’s record and audit the activity of its network.
 
