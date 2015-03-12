@@ -19,6 +19,9 @@
 * Glossary - Everyone
 * Identity
 * Suggested Topics
+  - Decentralized business examples
+  - Intro to programming on the blockchain
+  - Programming in Ethereum
  
 
 #Video
