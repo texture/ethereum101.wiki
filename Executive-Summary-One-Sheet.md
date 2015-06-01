@@ -1,3 +1,5 @@
+Started by: Jehan Chu
+
 ### Executive Overview
 * Ethereum is the next generation of Bitcoin technology; it is the future infrastructure of the internet 
 * Ethereum was created by Vitalik Buterin, a 21y/o Peter Thiel Fellowship recipient and 2014 World Technology Award winner for software (beating out Mark Zuckerberg)
