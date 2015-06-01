@@ -19,9 +19,9 @@
   - Intro to programming on the blockchain
   - Programming in Ethereum
  
-# Other
+## Other
 * [[Executive Summary One-Sheet]]
 * [[Glossary]]
 
-# 101 Video
+## 101 Video
 * [[General Description Video|General-Description-Video]]
