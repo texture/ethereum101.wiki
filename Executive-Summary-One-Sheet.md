@@ -1,0 +1,31 @@
+1. Executive Overview
+* Ethereum is the next generation of Bitcoin technology; it is the future infrastructure of the internet 
+* Ethereum was created by Vitalik Buterin, a 21y/o Peter Thiel Fellowship recipient and 2014 World Technology Award winner for software (beating out Mark Zuckerberg)
+* Ethereum creates a platform to tackle the most challenging issues/opportunities in the online space including  Fintech, security, Internet of Things, censorship, identity, and global money transfer
+* Ethereum is free and open source; publicly available and no company or government controls its use
+
+2. What does Ethereum do?
+* Ethereum creates a free public tech platform to create online applications, similar to the way the internet was a platform to create website applications from banking to email to youtube. Ethereum is an improvement because it is decentralised, open source, etc etc
+* Ethereum provides a secure backbone to build on; it is a foundation level technology
+
+3. How does it work?
+* Ethereum is based on Bitcoin technology (ie. blockchain technology), but totally separate from Bitcoin. Ethereum and Bitcoin are like apples and pears; same family, different fruits.
+* Think of a cloud-based system that has a bunch of apps that you pay for on a per-use basis; this is Ethereum. Anyone can build apps on Ethereum the same way apps are built on Android or the iPhone; there is virtually no fee or charge to build apps; users pay to use the apps they want to use
+* No one owns Ethereum; it is a freely available resource in a similar way as the internet
+
+4. What is the potential?
+* IoT, remittance, law, fintech, TBD applications
+* Fans/validators include: IBM+Samsung (ie. Adept), Nick Szabo, [add as many high-profile mainstream finance/VC/tech name checks as possible]
+
+5. What is the downside?
+* young technology; evolution path unclear
+* small initial user base, unproven uptake of application development
+* future regulation
+
+6. How can I invest or participate?
+* similar to “investing” in the internet; difficult to invest directly 
+* can invest in ethereum development companies or applications, but not in the “ethereum company” itself
+* buy ether, but not the point
+
+7. To learn more:
+* links
