@@ -1,7 +1,3 @@
-# Other
-* [[Executive Summary One-Sheet]]
-* [[Glossary]]
-
 # Slideshows
 
 * [[Decentralization & Trust|Decentralization-&-Trust]] -- Cameron 
@@ -23,6 +19,9 @@
   - Intro to programming on the blockchain
   - Programming in Ethereum
  
+# Other
+* [[Executive Summary One-Sheet]]
+* [[Glossary]]
 
 # 101 Video
 * [[General Description Video|General-Description-Video]]
