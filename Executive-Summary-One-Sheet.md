@@ -12,7 +12,7 @@ Started by: Jehan Chu
 * Ethereum provides a secure backbone to build on; it is a foundation level technology
 
 ### How does it work?
-* Ethereum is based on Bitcoin technology (ie. blockchain technology), but totally separate from Bitcoin. Ethereum and Bitcoin are like apples and pears; same family, different fruits.
+* Ethereum is based on blockchain technology; Bitcoin is an example of a simple technology also based on blockchain tech. Ethereum and Bitcoin are like apples and pears; same family, different fruits.
 * Think of a cloud-based system that has a bunch of apps that you pay for on a per-use basis; this is Ethereum. Anyone can build apps on Ethereum the same way apps are built on Android or the iPhone; there is virtually no fee or charge to build apps; users pay to use the apps they want to use
 * No one owns Ethereum; it is a freely available resource in a similar way as the internet
 
