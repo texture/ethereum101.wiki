@@ -32,4 +32,5 @@ Started by: Jehan Chu
 * buy ether, but not the point
 
 ### To learn more:
-* links
+* https://ethereum.org/
+* https://ethdev.com/
