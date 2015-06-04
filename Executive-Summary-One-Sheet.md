@@ -5,6 +5,7 @@ Started by: Jehan Chu
 * Ethereum was conceived by Vitalik Buterin, a 21y/o Peter Thiel Fellowship recipient and 2014 World Technology Award winner for software (beating out Mark Zuckerberg)
 * Ethereum has been realized by a dedicated team of world-class developers, lead by Vitalik Buterin, Gavin Wood and Jeffrey Wilcke.
 * Ethereum creates a platform to tackle the most challenging issues/opportunities in the online space including  Fintech, security, Internet of Things, censorship, identity, and global money transfer
+* Ethereum is poised to disrupt industries from banking to resource allocation
 * Ethereum is free and open source; publicly available and no company or government controls its use
 
 ### What does Ethereum do?
@@ -18,7 +19,7 @@ Started by: Jehan Chu
 * No one owns Ethereum; it is a freely accessable resource in a similar way as the internet
 
 ### What is the potential?
-* IoT, remittance, law, fintech, TBD applications
+* Disruption in industries related to IoT, remittance, law, fintech, TBD applications
 * Fans/validators include: IBM+Samsung (ie. Adept), Nick Szabo, [add as many high-profile mainstream finance/VC/tech name checks as possible]
 
 ### What is the downside?
