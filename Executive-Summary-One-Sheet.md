@@ -8,7 +8,8 @@ Started by: Jehan Chu
 * Ethereum is free and open source; publicly available and no company or government controls its use
 
 ### What does Ethereum do?
-* Ethereum creates a free public tech platform to create online applications, similar to the way the internet was a platform to create website applications from banking to email to youtube. Ethereum is an improvement because it is decentralised, open source, etc etc
+* Ethereum provides a public tech platform to create online applications, similar to the way the internet was a platform to create website applications from banking to email to youtube. 
+* Ethereum is new because it provides features such as guaranteed computation, user authentication, custom payment logic, etc, in a secure, open and unblockable way.
 * Ethereum provides a secure backbone to build on; it is a foundation level technology
 
 ### How does it work?
